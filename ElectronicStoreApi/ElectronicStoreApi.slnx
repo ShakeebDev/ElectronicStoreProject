@@ -1,0 +1,5 @@
+<Solution>
+  <Folder Name="/wwwroot/" />
+  <Folder Name="/wwwroot/images/" />
+  <Project Path="ElectronicStoreApi.csproj" />
+</Solution>

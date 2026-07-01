@@ -1,0 +1,43 @@
+# ========================
+# ASP.NET Core
+# ========================
+bin/
+obj/
+*.user
+*.suo
+.vs/
+*.log
+appsettings.Development.json
+
+# ========================
+# React / Node.js
+# ========================
+node_modules/
+dist/
+.env
+.env.local
+.env.production
+
+# ========================
+# Uploads / Media (لا نرفع الصور المرفوعة)
+# ========================
+ElectronicStoreApi/wwwroot/uploads/
+
+# ========================
+# OS
+# ========================
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ========================
+# JetBrains / VS Code
+# ========================
+.idea/
+.vscode/
+*.swp
+
+# ========================
+# Migration snapshots (اختياري - احذف السطر إذا أردت رفعها)
+# ========================
+# ElectronicStoreApi/Migrations/
